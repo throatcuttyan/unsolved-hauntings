@@ -1,7 +1,10 @@
 # Unsolved Hauntings — The Other Side, Public Record Collection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25745864.svg)](https://doi.org/10.5281/zenodo.25745864)
+
 An **AI Research Institute** research program.
 **Founder & PI:** Shane Jarrett (published as Shane Jay) — ORCID [0009-0004-1713-7238](https://orcid.org/0009-0004-1713-7238)
+**DOI:** [10.5281/zenodo.25745864](https://doi.org/10.5281/zenodo.25745864) — Zenodo record: https://zenodo.org/records/25745864 (concept DOI: [10.5281/zenodo.25745863](https://doi.org/10.5281/zenodo.25745863))
 
 ## What this is
 
@@ -41,4 +44,4 @@ MIT — see [LICENSE](LICENSE). The collection's own writing is released under M
 
 See [CITATION.cff](CITATION.cff). Suggested form:
 
-> Jarrett, S. (Shane Jay) (2026). *Unsolved Hauntings — The Other Side, Public Record Collection.* AI Research Institute. ORCID: 0009-0004-1713-7238.
+> Jarrett, S. (Shane Jay) (2026). *Unsolved Hauntings — The Other Side, Public Record Collection* (v1.0.1). AI Research Institute. ORCID: 0009-0004-1713-7238. DOI: 10.5281/zenodo.25745864. https://doi.org/10.5281/zenodo.25745864
